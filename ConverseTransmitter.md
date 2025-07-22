@@ -4,7 +4,7 @@
 - Sending voice data to the server
 ***
 # Inspector
-<img width="596" height="441" alt="image" src="https://github.com/user-attachments/assets/7a1f55c3-6299-487b-b7e2-de7b18aff939" /> <br>
+![](https://github.com/notnotnotswipez/ConverseVoicechat/blob/master/assets/wiki/conversetransmitterinspector.png)
 
 ***
 ### Allow Transmission
