@@ -4,7 +4,7 @@
 - Sending voice data to the server
 ***
 # Inspector
-![](https://github.com/notnotnotswipez/ConverseVoicechat/blob/main/Assets/Wiki/conversetransmitterinspector.png)
+<img width="604" height="446" alt="image" src="https://github.com/user-attachments/assets/fdff9f45-5be7-4120-87b7-e60b005c7cf8" />
 
 ***
 ### Allow Transmission
@@ -15,12 +15,12 @@ If true, this transmitter will transmit microphone data to the server. This only
 If the microphone input loudness is below this threshold, data will not be sent to the server. <br>
 <b>Default Value: 0.06<b>
 ***
-### Input Multiplier
-Multiplies input received into this transmitter by other players by this value. Should be used for player volume control. <br>
+### Send Multiplier
+Multiplies voice data sent out to the server by this value. Should be used for boosting/lowering the users own microphone gain. <br>
 <b>Default Value: 1<b>
 ***
-### Output Multiplier
-Multiplies output broadcasted by this transmitter by other players by this value. Should be used for boosting/lowering the users own microphone gain. <br>
+### Received Multiplier
+Multiplies data that the client received from this transmitter by this value. Should be used for volume management of other players. <br>
 <b>Default Value: 1<b>
 ***
 ### Linked Receivers
