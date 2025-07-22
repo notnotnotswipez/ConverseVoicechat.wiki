@@ -34,4 +34,4 @@ List<AudioSource> GetAllActiveSources()
 ```cpp
 float loudness
 ```
-<b>Description:</b> Is the up-to-date loudness value of this receivers dataset. Multiple transmitters sending data contribute to this value simultaneously, so multiple people talking through one receiver will result in a higher value.
+<b>Description:</b> Is the up-to-date loudness value of this receiver. Multiple transmitters sending data contribute to this value simultaneously, so multiple people talking through one receiver will result in a higher value.
