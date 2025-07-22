@@ -60,8 +60,8 @@ public class SimpleVoiceChat : NetworkBehaviour
 }
 ```
 
-The script above would start the players transmitter with their system default microphone. <br>
-Putting this on your player might look like: <br>
+The script above would start the players own transmitter with their system default microphone. <br>
+Putting this on your player prefab might look like: <br>
 
 <img width="601" height="300" alt="image" src="https://github.com/user-attachments/assets/65b9c3f8-6118-49af-9c35-c93fde2a99e8" /> <br>
 
