@@ -35,6 +35,41 @@ On your <b>ConverseTransmitter</b>, add the <b>ConverseReceiver</b> thats on you
 
 You may configure whatever settings you'd like on your <b>[ConverseTransmitter](https://github.com/notnotnotswipez/ConverseVoicechat/wiki/ConverseTransmitter)</b> or your <b>[ConverseReceiver](https://github.com/notnotnotswipez/ConverseVoicechat/wiki/ConverseReceiver)</b>. You can get information on those component settings via each components respective wiki site.
 
+***
+
+# How do I activate my microphone?
+### You must activate transmitter microphones via scripting!
+They don't need to be complex, for simple integration, you can do something like:
+
+```csharp
+using Converse;
+using Mirror;
+using UnityEngine;
+
+public class SimpleVoiceChat : NetworkBehaviour
+{
+    [SerializeField]
+    ConverseTransmitter localTransmitter;
+
+    void Start()
+    {
+        if (isLocalPlayer) {
+            localTransmitter.StartMicrophone(null);
+        }
+    }
+}
+```
+
+The script above would start the players transmitter with their system default microphone. <br>
+Putting this on your player might look like: <br>
+
+<img width="601" height="300" alt="image" src="https://github.com/user-attachments/assets/65b9c3f8-6118-49af-9c35-c93fde2a99e8" /> <br>
+
+That is all that is required for bare-minimum voice chat. <br>
+For PTT or adding/removing receivers at runtime, check ConverseDemoController.cs inside of Converse/Demonstration/Scripts along with its associated ConverseDemoScene.
+
+
+
 
 
 
