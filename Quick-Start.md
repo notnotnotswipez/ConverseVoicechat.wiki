@@ -31,7 +31,7 @@ You <b>likely</b> want your players vocal source to be 3D, so change your AudioS
 
 On your <b>ConverseTransmitter</b>, add the <b>ConverseReceiver</b> thats on your player into the Linked Receivers list, like so:
 
-<img width="407" height="462" alt="image" src="https://github.com/user-attachments/assets/03ea0db4-f6bb-43f6-8b4d-9a37aa5d758c" /> <br>
+<img width="406" height="346" alt="image" src="https://github.com/user-attachments/assets/337a7b9a-0c29-4790-8547-1e9849040307" />
 
 You may configure whatever settings you'd like on your <b>[ConverseTransmitter](https://github.com/notnotnotswipez/ConverseVoicechat/wiki/ConverseTransmitter)</b> or your <b>[ConverseReceiver](https://github.com/notnotnotswipez/ConverseVoicechat/wiki/ConverseReceiver)</b>. You can get information on those component settings via each components respective wiki site.
 
